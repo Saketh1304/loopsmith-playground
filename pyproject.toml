@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "playground"
+version = "0.1.0"
+description = "A throwaway project for trying loopsmith's --pr."
+requires-python = ">=3.11"
+
+# The code lives under src/, so the tests can import it only once it is
+# installed (pip install -e .). That makes loopsmith's --setup necessary.
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
