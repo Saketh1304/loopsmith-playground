@@ -3,7 +3,7 @@
 import re
 
 SECONDS_IN = {"h": 3600, "m": 60, "s": 1}
-PART = re.compile(r"(\d)([hms])")
+PART = re.compile(r"(\d+)([hms])")
 
 
 def parse_duration(text: str) -> int:
